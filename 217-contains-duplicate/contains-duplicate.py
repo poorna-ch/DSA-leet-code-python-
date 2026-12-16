@@ -1,9 +1,9 @@
 class Solution(object):
     def containsDuplicate(self, nums):
-        hash_set=set()
+        h_set=set()
         for i in nums:
-            if i in hash_set:
+            if i in h_set:
                 return True
-            hash_set.add(i)
+            h_set.add(i)
         return False
         
